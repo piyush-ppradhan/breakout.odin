@@ -8,6 +8,7 @@ odin run main.odin -file
 ```
 ## Gameplay
 - `Space`: "Launch"
+- `Left, Right Arrow`: Move bar left/right
 - `Escape`: Pause
 - `q`: Quit
 - `r`: Restart
