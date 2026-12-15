@@ -4,6 +4,7 @@
 ## Quick Start
 ```bash
 git clone https://github.com/piyush-ppradhan/breakout.odin
+cd breakout.odin
 odin run main.odin -file
 ```
 ## Gameplay
